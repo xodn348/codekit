@@ -17,7 +17,7 @@ describe('constitution and rules generation', () => {
     expect(estimatedTokens).toBeLessThanOrEqual(1200);
     expect(constitution).toContain('MUST');
     expect(constitution).toContain('NEVER');
-    expect(constitution).toContain('AGENTS.md');
+    expect(constitution).toContain('get_checklist');
     expect(constitution).toContain('TSDoc');
     expect(constitution).toContain('typed domain errors');
   });

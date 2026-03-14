@@ -22,11 +22,11 @@
     "build": "tsc && chmod +x dist/index.js",
     "test": "vitest run",
     "test:watch": "vitest",
-    "version": "node scripts/update-readme.js && git add README.md"
+    "version": "node ../../scripts/update-readme.js && git add README.md"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/xodn348/ai-native.git"
+    "url": "https://github.com/xodn348/codekit.git"
   },
   "license": "MIT",
   "keywords": [

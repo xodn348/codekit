@@ -1,6 +1,6 @@
 # CodeSure Benchmark Results
 
-- Fixture Directory: `/Users/jnnj92/codesure/tests/fixtures/development`
+- Fixture Directory: `/Users/jnnj92/projects/codekit/packages/codesure/tests/fixtures/development`
 - Scanned Files: 41
 
 | Category | TP | FN | TN | FP | TPR | FPR | Youden |
